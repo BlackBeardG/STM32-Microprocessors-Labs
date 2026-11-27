@@ -49,7 +49,7 @@
             <InvalidFlash>1</InvalidFlash>
           </TargetStatus>
           <OutputDirectory>.\Objects\</OutputDirectory>
-          <OutputName>babis</OutputName>
+          <OutputName>stm32f411_labs</OutputName>
           <CreateExecutable>1</CreateExecutable>
           <CreateLib>0</CreateLib>
           <CreateHexFile>0</CreateHexFile>
@@ -385,9 +385,9 @@
           <GroupName>Source Group 1</GroupName>
           <Files>
             <File>
-              <FileName>test.c</FileName>
+              <FileName>assembly_demo.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\test.c</FilePath>
+              <FilePath>.\assembly_demo.c</FilePath>
             </File>
             <File>
               <FileName>ASM_NewProject.s</FileName>
@@ -405,14 +405,14 @@
               <FilePath>.\mod7.s</FilePath>
             </File>
             <File>
-              <FileName>fibo.s</FileName>
+              <FileName>fibonacci.s</FileName>
               <FileType>2</FileType>
-              <FilePath>.\fibo.s</FilePath>
+              <FilePath>.\fibonacci.s</FilePath>
             </File>
             <File>
-              <FileName>bonus.s</FileName>
+              <FileName>checksum.s</FileName>
               <FileType>2</FileType>
-              <FilePath>.\bonus.s</FilePath>
+              <FilePath>.\checksum.s</FilePath>
             </File>
           </Files>
         </Group>
