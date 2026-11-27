@@ -1,0 +1,22 @@
+# Keil µVision build output
+Objects/
+Listings/
+*.o
+*.d
+*.axf
+*.map
+*.htm
+*.lnp
+*.dep
+*.build_log.htm
+
+# Per-user µVision settings
+*.uvguix.*
+*.uvoptx
+DebugConfig/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
